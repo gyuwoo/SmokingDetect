@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['cigarette', 'person', 'smoke']
+
+roboflow:
+  workspace: gyuwoo
+  project: smoke0414
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gyuwoo/smoke0414/dataset/7
